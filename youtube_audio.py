@@ -1,3 +1,7 @@
+"""
+Download youtube audio on m4a audio.
+Input: full web address // Output on the same directory
+"""
 # Use pytubefix instead of oytube
 import os
 from pytubefix import YouTube
@@ -12,6 +16,7 @@ def youtubeAudioVideoDownload(url):
     print("\nDownloading ... ",yt.title)
     ys = yt.streams.get_audio_only()
     ys.download()
+    os.system("explorer.exe .")
     print("\nFile downloaded!!")
 
 def urlWebAddress()-> str:

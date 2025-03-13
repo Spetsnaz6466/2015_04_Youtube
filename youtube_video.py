@@ -12,6 +12,7 @@ def youtubeVideoDownload(url):
     print("\nDownloading ... ",yt.title)
     ys = yt.streams.get_highest_resolution()
     ys.download()
+    os.system("explorer.exe .")
     print("\nFile downloaded!!")
 
 def urlWebAddress()-> str:
