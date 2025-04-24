@@ -4,6 +4,7 @@ Input: full web address // Output on the same directory
 """
 # Use pytubefix instead of oytube
 import os
+os.system("pip install pytubefix")
 from pytubefix import YouTube
 
 

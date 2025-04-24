@@ -1,0 +1,23 @@
+"""
+url2 = input("Input lyrics address: ")
+url2 ="https://www.letras.com/armonia-10/917065/"
+response = requests.get(url=url2)
+print("Code: ",response.status_code)
+#print(response.content)  # ver el contenido del html
+soup = BeautifulSoup(response.content, "html.parser")
+_title = soup.find('h1',class_="textStyle-primary").text.strip()
+print("Song Lyrics: ",_title)
+file = _title + ".txt"
+print("Title: ",_title)
+print("File: ",file)
+##########
+
+texto = soup.find('div',class_="lyric-original").find_all('p')
+print(texto)
+for i in texto:
+    print(i.text)
+with open(file,"a") as file0:
+    for i in texto:
+        file0.write(i.text)
+
+"""

@@ -1,5 +1,6 @@
 # Use pytubefix instead of oytube
 import os
+os.system("pip install pytubefix")
 from pytubefix import YouTube
 
 
